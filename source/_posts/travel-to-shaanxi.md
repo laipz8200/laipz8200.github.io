@@ -1,6 +1,7 @@
 ---
 title: 去了一趟陕西
 date: 2026-11-16 13:01:50
+category: life
 tags:
   - tranvel
 ---
