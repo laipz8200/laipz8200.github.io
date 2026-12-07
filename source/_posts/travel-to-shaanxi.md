@@ -3,7 +3,7 @@ title: 去了一趟陕西
 date: 2026-11-16 13:01:50
 category: life
 tags:
-  - tranvel
+  - travel 
 ---
 
 去了一趟陕西，和家人一起自驾穿越秦岭，在此记录一下路上的风景，边学边拍中。
