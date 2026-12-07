@@ -6,7 +6,7 @@ tags:
   - tranvel
 ---
 
-去了一趟陕西，和家人一起自家穿越秦岭，在此记录一下路上的风景，边学边拍中。
+去了一趟陕西，和家人一起自驾穿越秦岭，在此记录一下路上的风景，边学边拍中。
 
 ![1793851956000_R0000139_7DA84AD1C500_CAMERAMARK](photos/1793851956000_R0000139_7DA84AD1C500_CAMERAMARK.webp)
 
@@ -41,6 +41,6 @@ tags:
 ![1793879394000_R0000184_561C35D4711C_CAMERAMARK](photos/R0000861_A9EABC1F54E1_CAMERAMARK.webp)
 ![1793879394000_R0000184_561C35D4711C_CAMERAMARK](photos/R0000864_5CF0300DB1A1_CAMERAMARK.webp)
 
-感谢 [zipic app](https://docs.zipic.app/) 帮我解决了压缩图片的问题，要把原图上传到这个播客的话，想必会是一场灾难吧（笑）。
+感谢 [zipic app](https://docs.zipic.app/) 帮我解决了压缩图片的问题，要把原图上传到这个博客的话，想必会是一场灾难吧（笑）。
 
-哦对了，这篇播客含 AI 量为 0，毕竟一共也没几个字。
+哦对了，这篇博客含 AI 量为 0，毕竟一共也没几个字。
