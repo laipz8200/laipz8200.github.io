@@ -3,7 +3,7 @@ title: "使用 Apple Notes 发布个人网站"
 published: 2023-08-30
 description: "Montaigne 是一个可以将 Apple Notes 发布为个人网站的服务。"
 tags: ["apple note", "blog", "montaigne"]
-category: ""
+category: "toys"
 draft: false
 ---
 

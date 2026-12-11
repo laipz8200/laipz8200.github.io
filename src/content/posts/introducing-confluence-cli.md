@@ -3,7 +3,7 @@ title: "我写了一个 Confluence CLI"
 published: 2026-05-15
 description: "最近写了一个新的小工具：confluence-cli。 它是一个面向 Confluence Cloud 的命令行工具。它围绕几类常见的 Confluence 工作流设计：列出空间、搜索页面、读取页面、创建页面、更新页面，让这些操作对人和 Agent 都足够可预测。"
 tags: ["confluence", "cli", "agent", "rust"]
-category: "programming"
+category: "toys"
 draft: false
 ---
 
