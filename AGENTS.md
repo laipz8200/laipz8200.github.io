@@ -28,13 +28,29 @@ published: 2026-12-11
 description: "Concise plain-text summary for post cards, SEO, and RSS"
 image: "" # Optional cover image (e.g. "./photos/cover.webp")
 tags: []
-category: "programming" # Typical values: programming, thoughts, life
+category: "programming" # Typical values: programming, thoughts, life, toys
 draft: false
 ---
 ```
 
 - Always format `published` as `YYYY-MM-DD` (no time or timezone offset) so dates stay consistent across timezones and match legacy `/:year/:month/:day/:slug/` redirects.
 - For photo-heavy travel posts, wrap consecutive Markdown images in `<div class="photo-gallery">` with blank lines inside the `<div>` so Markdown renders them into the 2-column responsive masonry gallery + swipeable PhotoSwipe lightbox.
+
+### Image Compression (Zipic)
+- Before committing new photos or large images placed in `src/content/posts/<slug>/`, compress and resize them locally using the **Zipic CLI** with the saved **`Blog Photos`** preset (`format: webp`, `level: 3`, `longest-side: 2400`, in-place without suffix or subfolder):
+
+```bash
+zipic compress --json --preset "Blog Photos" src/content/posts/<slug>/photos
+```
+
+- Always pass `--json`, check the process exit code, `isError`, and every `data.results[].state` (report `saved_pct` for `success` rows only).
+- Because the `Blog Photos` preset converts and replaces files in place (`overwrite: true`, `location: original`), only run it on assets copied into the post folder — pass `--output <dir>` if originals outside the repo must be preserved.
+- If source files were converted from `.jpg` / `.png` / `.heic` to `.webp`, update the Markdown image references to match the `.webp` filenames.
+- If the `Blog Photos` preset does not exist on a new machine, recreate it with:
+
+```bash
+zipic preset create --json --name "Blog Photos" --format webp --level 3 --longest-side 2400 --location original --no-suffix --no-subfolder --overwrite
+```
 
 ### Static Pages & Assets
 - About page (`Whoami` & friend links): `src/content/spec/about.md`
