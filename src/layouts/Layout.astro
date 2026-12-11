@@ -19,6 +19,9 @@ import { defaultFavicons } from "../constants/icon";
 import type { Favicon } from "../types/config";
 import { pathsEqual, url } from "../utils/url-utils";
 import "katex/dist/katex.css";
+import "../styles/variables.styl";
+import "../styles/markdown-extend.styl";
+import "../styles/global.css";
 
 interface Props {
 	title?: string;
@@ -557,6 +560,9 @@ function createPhotoSwipe() {
 	lightbox.addFilter("domItemData", (itemData, element) => {
 		if (element instanceof HTMLImageElement) {
 			let fullSrc = element.src
+			let fullWidth = Number(element.getAttribute("width") || element.naturalWidth || window.innerWidth)
+			let fullHeight = Number(element.getAttribute("height") || element.naturalHeight || window.innerHeight)
+
 			if (element.srcset) {
 				const candidates = element.srcset
 					.split(",")
@@ -569,14 +575,16 @@ function createPhotoSwipe() {
 					.sort((a, b) => b.width - a.width)
 				if (candidates[0]?.url) {
 					fullSrc = candidates[0].url
+					if (candidates[0].width > 0 && fullWidth > 0 && fullHeight > 0) {
+						fullHeight = Math.round((candidates[0].width * fullHeight) / fullWidth)
+						fullWidth = candidates[0].width
+					}
 				}
 			}
 
 			itemData.src = fullSrc
-
-			itemData.w = Number(element.getAttribute("width") || element.naturalWidth || window.innerWidth)
-			itemData.h = Number(element.getAttribute("height") || element.naturalHeight || window.innerHeight)
-
+			itemData.w = fullWidth
+			itemData.h = fullHeight
 			itemData.msrc = element.currentSrc || element.src
 		}
 

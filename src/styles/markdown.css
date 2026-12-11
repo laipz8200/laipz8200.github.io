@@ -134,10 +134,12 @@
         }
 
         img {
+            display: block;
             width: 100%;
             height: auto;
             margin: 0;
             border-radius: 0.75rem;
+            background-color: var(--btn-regular-bg);
             box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
             transition: transform 0.2s ease, opacity 0.2s ease;
 

@@ -19,6 +19,7 @@ import { expressiveCodeConfig } from "./src/config.ts";
 import { pluginLanguageBadge } from "./src/plugins/expressive-code/language-badge.ts";
 import { AdmonitionComponent } from "./src/plugins/rehype-component-admonition.mjs";
 import { GithubCardComponent } from "./src/plugins/rehype-component-github-card.mjs";
+import { rehypeOptimizeImages } from "./src/plugins/rehype-optimize-images.mjs";
 import { parseDirectiveNode } from "./src/plugins/remark-directive-rehype.js";
 import { remarkExcerpt } from "./src/plugins/remark-excerpt.js";
 import { remarkReadingTime } from "./src/plugins/remark-reading-time.mjs";
@@ -31,7 +32,7 @@ export default defineConfig({
 	trailingSlash: "always",
 	image: {
 		layout: "constrained",
-		breakpoints: [640, 1280, 2048],
+		breakpoints: [480, 960, 1920],
 	},
 	integrations: [
 		tailwind({
@@ -121,6 +122,7 @@ export default defineConfig({
 			parseDirectiveNode,
 		],
 		rehypePlugins: [
+			rehypeOptimizeImages,
 			rehypeKatex,
 			rehypeSlug,
 			[

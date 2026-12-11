@@ -8,12 +8,26 @@ interface Props {
 	alt?: string;
 	position?: string;
 	basePath?: string;
+	priority?: boolean;
+	sizes?: string;
+	widths?: number[];
+	maxWidth?: number;
 }
 
 import { Image } from "astro:assets";
 import { url } from "../../utils/url-utils";
 
-const { id, src, alt, position = "center", basePath = "/" } = Astro.props;
+const {
+	id,
+	src,
+	alt,
+	position = "center",
+	basePath = "/",
+	priority = false,
+	sizes,
+	widths,
+	maxWidth,
+} = Astro.props;
 const className = Astro.props.class;
 
 const isLocal = !(
@@ -29,9 +43,12 @@ const isPublic = src.startsWith("/");
 // biome-ignore lint/suspicious/noImplicitAnyLet: <check later>
 let img;
 if (isLocal) {
-	const files = import.meta.glob<ImageMetadata>("../../**", {
-		import: "default",
-	});
+	const files = import.meta.glob<ImageMetadata>(
+		"../../**/*.{png,jpg,jpeg,webp,avif,gif,svg}",
+		{
+			import: "default",
+		},
+	);
 	let normalizedPath = path
 		.normalize(path.join("../../", basePath, src))
 		.replace(/\\/g, "/");
@@ -44,11 +61,35 @@ if (isLocal) {
 	img = await file();
 }
 
+const targetWidth =
+	isLocal && img && maxWidth && img.width > maxWidth ? maxWidth : undefined;
+
 const imageClass = "w-full h-full object-cover";
 const imageStyle = `object-position: ${position}`;
 ---
-<div id={id} class:list={[className, 'overflow-hidden relative']}>
+<div id={id} class:list={[className, 'overflow-hidden relative bg-[var(--btn-regular-bg)]']}>
     <div class="transition absolute inset-0 dark:bg-black/10 bg-opacity-50 pointer-events-none"></div>
-    {isLocal && img && <Image src={img} alt={alt || ""} class={imageClass} style={imageStyle}/>}
-    {!isLocal && <img src={isPublic ? url(src) : src} alt={alt || ""} class={imageClass} style={imageStyle}/>}
+    {isLocal && img && (
+        <Image
+            src={img}
+            alt={alt || ""}
+            width={targetWidth}
+            widths={widths}
+            sizes={sizes}
+            priority={priority}
+            class={imageClass}
+            style={imageStyle}
+        />
+    )}
+    {!isLocal && (
+        <img
+            src={isPublic ? url(src) : src}
+            alt={alt || ""}
+            loading={priority ? "eager" : "lazy"}
+            fetchpriority={priority ? "high" : "auto"}
+            decoding={priority ? "sync" : "async"}
+            class={imageClass}
+            style={imageStyle}
+        />
+    )}
 </div>
