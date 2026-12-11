@@ -16,25 +16,25 @@
 
 ### 正在读...
 
-- UNIX 编程艺术
-- 计算机程序的构造与解释(SICP)
-- 人类简史
+- [UNIX 编程艺术](https://neodb.social/book/11zigVjV0NgF0g7eHL0Gyy)
+- [计算机程序的构造与解释(SICP)](https://neodb.social/book/6qPw2zQ2jZFTc0HBQKCKHK)
+- [人类简史](https://neodb.social/book/51bFn01lYsM5uXnOJ9WM3P)
 - [只是为了好玩 - Linus Torvalds](https://neodb.social/book/6BqstAJ8u008ml1OSWkhHG)
-- 计算之魂 - 吴军
+- [计算之魂 - 吴军](https://neodb.social/book/7YUngc26JRNvXvY2ARKNYb)
 - [人是一根会思考的芦苇](https://neodb.social/book/3YxP2UsuuD170aR9SUYdW1)
 
 ### 我读过...
 
 - [代码大全](https://neodb.social/book/3eyZJynpcfJvPod8FIQru4)
 - [深入理解计算机系统(CSAPP)](https://neodb.social/book/0cSLIGsDMXWHrRkjgB8V7l)
-- 数学之美 - 吴军
+- [数学之美 - 吴军](https://neodb.social/book/3n24cp6LDKrs7aOkyBLQcj)
 - [领域驱动设计 - 软件核心复杂度应对之道(DDD)](https://neodb.social/book/05JT0lg5vhauhVKgjx8miU)
-- 松本行弘的程序世界
-- 重构 - 改善既有代码的设计
-- 架构整洁之道
-- 数据密集型应用系统设计(DDIA)
-- 日本世相系列 - 饱食穷民
-- 芒格之道
+- [松本行弘的程序世界](https://neodb.social/book/2Xrpa5WIzhs2NtICv18gR9)
+- [重构 - 改善既有代码的设计](https://neodb.social/book/0jQNLwXxE0wTBCNEfj1Opl)
+- [架构整洁之道](https://neodb.social/book/1rKjNwJA3Zw8ZNsWkCjxh8)
+- [数据密集型应用系统设计(DDIA)](https://neodb.social/book/4h85x9PjOVG9sSVJO5HaTq)
+- [日本世相系列 - 饱食穷民](https://neodb.social/book/1JxRsrvywyhYtr4DnlH1Kd)
+- [芒格之道](https://neodb.social/book/4xGqoCBIma3pQ325P3K7VA)
 - [技术陷阱](https://neodb.social/book/0GpiWYwR0CIL3tR3bC525q)
 - [穷查理宝典](https://neodb.social/book/08vh6ckM0Ob4V8Ml6sfwZI)
 - [大教堂与集市](https://neodb.social/book/5kfSd75z4VHvMiIVNgfhe5)
