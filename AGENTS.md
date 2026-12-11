@@ -13,6 +13,7 @@ Always use `pnpm` (do not use `npm` or `yarn`; enforced via `only-allow pnpm` an
 - `pnpm check` — Run Astro / TypeScript diagnostics (`astro check`)
 - `pnpm lint` / `pnpm format` — Run Biome checks and formatting on `./src`
 - `pnpm new-post -- <slug>` — Scaffold a new post in `src/content/posts/`
+- `pnpm sync-neodb` — Refresh the fallback NeoDB reading list snapshot (`src/data/neodb-books.json`)
 
 ## Content Guidelines
 
@@ -53,8 +54,9 @@ zipic preset create --json --name "Blog Photos" --format webp --level 3 --longes
 ```
 
 ### Static Pages & Assets
-- About page (`Whoami` & friend links): `src/content/spec/about.md`
-- Site branding, navigation, profile, license, analytics, and Giscus config: `src/config.ts`
+- About page bio (`Whoami`): `src/content/spec/about.md`
+- About page reading list: auto-synced at build time from NeoDB (`src/utils/neodb.ts` + `src/components/misc/NeoDBBooks.astro`), with fallback snapshot `src/data/neodb-books.json` and daily scheduled rebuilds in `.github/workflows/pages.yml` (`SKIP_NEODB_SYNC=1` skips live fetch offline).
+- Site branding, navigation, profile, license, analytics, NeoDB, friend links, and Giscus config: `src/config.ts`
 - Custom domain & GitHub Pages files: keep `public/CNAME` (`yeningxue.com`) and `public/.nojekyll` intact.
 - Legacy Hexo URL redirects live in `src/pages/[year]/[month]/[day]/[slug].astro`, `src/pages/archives/index.astro`, `src/pages/categories/index.astro`, and `src/pages/tags/index.astro` (filtered out of sitemap and Pagefind). Do not remove them unless intentionally breaking old URLs.
 
