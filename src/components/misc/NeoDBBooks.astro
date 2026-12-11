@@ -1,0 +1,117 @@
+---
+import { Icon } from "astro-icon/components";
+import { neodbConfig } from "@/config";
+import { getNeoDBReadingList } from "@/utils/neodb";
+
+const instance = (neodbConfig.instance || "https://neodb.social").replace(
+	/\/$/,
+	"",
+);
+const profileUrl = `${instance}/users/${encodeURIComponent(neodbConfig.username)}/`;
+
+const readingList = neodbConfig.enable
+	? await getNeoDBReadingList(
+			neodbConfig.username,
+			instance,
+			neodbConfig.excludeUrls,
+		)
+	: null;
+---
+
+{readingList && (
+	<section class="mt-8 not-prose">
+		<div class="flex flex-wrap items-baseline justify-between gap-2 mb-3">
+			<h2 class="text-2xl font-bold text-90">我读什么书</h2>
+			<a
+				href={profileUrl}
+				target="_blank"
+				rel="noopener noreferrer"
+				class="inline-flex items-center gap-1 text-sm font-medium text-[var(--primary)] hover:underline underline-offset-4"
+			>
+				<span>NeoDB 书单</span>
+				<Icon name="fa6-solid:arrow-up-right-from-square" class="text-[0.7rem]" />
+			</a>
+		</div>
+
+		<blockquote class="relative pl-4 py-1 my-4 text-75 before:content-[''] before:absolute before:left-0 before:top-0 before:h-full before:w-1 before:rounded-full before:bg-[var(--btn-regular-bg)]">
+			以下书单自动同步自我的 NeoDB。如果你和我有相似的书单，我们应该会聊得来。
+		</blockquote>
+
+		{readingList.progress.length > 0 && (
+			<div class="mt-6">
+				<div class="flex items-center gap-2 mb-3">
+					<h3 class="text-lg font-bold text-90">正在读</h3>
+					<span class="px-2 py-0.5 text-xs font-bold rounded-md bg-[var(--btn-regular-bg)] text-[var(--btn-content)]">
+						{readingList.progress.length}
+					</span>
+				</div>
+				<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+					{readingList.progress.map((book) => (
+						<a
+							href={book.url}
+							target="_blank"
+							rel="noopener noreferrer"
+							class="group flex items-start justify-between gap-3 px-3.5 py-3 rounded-xl bg-black/[0.025] dark:bg-white/[0.03] hover:bg-[var(--btn-plain-bg-hover)] active:bg-[var(--btn-plain-bg-active)] border border-black/[0.05] dark:border-white/[0.06] transition"
+						>
+							<div class="min-w-0 flex-1">
+								<div class="font-medium text-90 group-hover:text-[var(--primary)] transition truncate">
+									{book.title}
+								</div>
+								<div class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-50">
+									{book.author && <span class="truncate max-w-[14rem]">{book.author}</span>}
+									{book.author && book.markDate && <span class="opacity-50">·</span>}
+									{book.markDate && <span class="tabular-nums">{book.markDate}</span>}
+								</div>
+							</div>
+							<Icon
+								name="fa6-solid:arrow-up-right-from-square"
+								class="mt-1 shrink-0 text-[0.7rem] text-30 group-hover:text-[var(--primary)] transition"
+							/>
+						</a>
+					))}
+				</div>
+			</div>
+		)}
+
+		{readingList.complete.length > 0 && (
+			<div class="mt-6">
+				<div class="flex items-center gap-2 mb-3">
+					<h3 class="text-lg font-bold text-90">我读过</h3>
+					<span class="px-2 py-0.5 text-xs font-bold rounded-md bg-[var(--btn-regular-bg)] text-[var(--btn-content)]">
+						{readingList.complete.length}
+					</span>
+				</div>
+				<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+					{readingList.complete.map((book) => (
+						<a
+							href={book.url}
+							target="_blank"
+							rel="noopener noreferrer"
+							class="group flex items-start justify-between gap-3 px-3.5 py-3 rounded-xl bg-black/[0.025] dark:bg-white/[0.03] hover:bg-[var(--btn-plain-bg-hover)] active:bg-[var(--btn-plain-bg-active)] border border-black/[0.05] dark:border-white/[0.06] transition"
+						>
+							<div class="min-w-0 flex-1">
+								<div class="font-medium text-90 group-hover:text-[var(--primary)] transition truncate">
+									{book.title}
+								</div>
+								<div class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-50">
+									{book.author && <span class="truncate max-w-[14rem]">{book.author}</span>}
+									{book.author && book.markDate && <span class="opacity-50">·</span>}
+									{book.markDate && <span class="tabular-nums">{book.markDate}</span>}
+								</div>
+							</div>
+							<Icon
+								name="fa6-solid:arrow-up-right-from-square"
+								class="mt-1 shrink-0 text-[0.7rem] text-30 group-hover:text-[var(--primary)] transition"
+							/>
+						</a>
+					))}
+				</div>
+			</div>
+		)}
+
+		<p class="mt-4 text-xs text-50">
+			书单自动同步自 <a href={profileUrl} target="_blank" rel="noopener noreferrer" class="text-[var(--primary)] hover:underline underline-offset-4">NeoDB (@{neodbConfig.username})</a>
+			{readingList.syncedAt && <span> · 更新于 {readingList.syncedAt}</span>}
+		</p>
+	</section>
+)}

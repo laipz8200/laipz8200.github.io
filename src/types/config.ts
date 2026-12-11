@@ -118,3 +118,16 @@ export type GiscusConfig = {
 export type AnalyticsConfig = {
 	googleAnalyticsId?: string;
 };
+
+export type NeoDBConfig = {
+	enable: boolean;
+	username: string;
+	instance?: string;
+	excludeUrls?: string[];
+};
+
+export type FriendLink = {
+	name: string;
+	url: string;
+	description?: string;
+};

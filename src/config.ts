@@ -1,9 +1,11 @@
 import type {
 	AnalyticsConfig,
 	ExpressiveCodeConfig,
+	FriendLink,
 	GiscusConfig,
 	LicenseConfig,
 	NavBarConfig,
+	NeoDBConfig,
 	ProfileConfig,
 	SiteConfig,
 } from "./types/config";
@@ -111,3 +113,17 @@ export const giscusConfig: GiscusConfig = {
 export const analyticsConfig: AnalyticsConfig = {
 	googleAnalyticsId: "G-KH8R6XKR3D",
 };
+
+export const neodbConfig: NeoDBConfig = {
+	enable: true,
+	username: "yeningxue",
+	instance: "https://neodb.social",
+	excludeUrls: [],
+};
+
+export const friendsConfig: FriendLink[] = [
+	{
+		name: "TED.DING",
+		url: "https://tedding.dev",
+	},
+];

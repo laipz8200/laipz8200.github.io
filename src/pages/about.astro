@@ -1,7 +1,9 @@
 ---
-
 import { getEntry, render } from "astro:content";
 import Markdown from "@components/misc/Markdown.astro";
+import NeoDBBooks from "@components/misc/NeoDBBooks.astro";
+import { Icon } from "astro-icon/components";
+import { friendsConfig } from "@/config";
 import I18nKey from "../i18n/i18nKey";
 import { i18n } from "../i18n/translation";
 import MainGridLayout from "../layouts/MainGridLayout.astro";
@@ -16,10 +18,31 @@ const { Content } = await render(aboutPost);
 ---
 <MainGridLayout title={i18n(I18nKey.about)} description={i18n(I18nKey.about)}>
     <div class="flex w-full rounded-[var(--radius-large)] overflow-hidden relative min-h-32">
-        <div class="card-base z-10 px-9 py-6 relative w-full ">
+        <div class="card-base z-10 px-6 md:px-9 py-6 relative w-full">
             <Markdown class="mt-2">
                 <Content />
             </Markdown>
+
+            <NeoDBBooks />
+
+            {friendsConfig.length > 0 && (
+                <section class="mt-8 not-prose">
+                    <h2 class="text-2xl font-bold text-90 mb-3">友情链接</h2>
+                    <div class="flex flex-wrap gap-2.5">
+                        {friendsConfig.map((friend) => (
+                            <a
+                                href={friend.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="group inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[var(--btn-regular-bg)] hover:bg-[var(--btn-regular-bg-hover)] active:bg-[var(--btn-regular-bg-active)] text-[var(--btn-content)] font-medium transition"
+                            >
+                                <span>{friend.name}</span>
+                                <Icon name="fa6-solid:arrow-up-right-from-square" class="text-[0.7rem] opacity-60 group-hover:opacity-100 transition" />
+                            </a>
+                        ))}
+                    </div>
+                </section>
+            )}
         </div>
     </div>
 </MainGridLayout>

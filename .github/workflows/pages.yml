@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - master  # default branch
+  schedule:
+    - cron: '0 20 * * *'  # Daily at 04:00 Asia/Shanghai to auto-sync NeoDB reading list
   workflow_dispatch:
 
 permissions:
