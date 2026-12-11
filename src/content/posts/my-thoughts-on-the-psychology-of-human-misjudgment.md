@@ -17,8 +17,6 @@ draft: false
 
 比起读后感，这篇文章更像一个工具——用来自我反省的工具。
 
-**你可能会在文章中看到一些用两个中括号标注的内容，那是指向其他 obsidian 文章的链接，在我完成那些内容之后，我会将它们替换为具体的 URL，在此之前请忽略它们**
-
 ## 容易导致人类犯错的心理倾向清单
 
 这是一份根据芒格的《人类误判心理学》整理出的 checklist，目的是经常拿出来检查自己的行为是否受到了其中一种或多种倾向的影响。
@@ -50,10 +48,6 @@ draft: false
 ### 喜欢 / 热爱倾向
 
 > 在遗传因素的作用之下，刚孵出来的小鹅在破壳而出后将会“热爱”并跟随第一个对它和善的生物，那几乎总是它的母亲。
-
-关联：
-
-- [[My thoughts on "Influence - The Psychology of Persuasion"#喜好]]
 
 简单来说，人们在面对他们喜欢的东西时会表现得不那么客观和理性。
 
@@ -94,8 +88,7 @@ draft: false
 
 关联：
 
-- [[My thoughts on "Influence - The Psychology of Persuasion"#承诺和一致]]
-- [[My thoughts on "The Psychology of Human Misjudgment"#避免怀疑倾向|避免怀疑倾向]]
+- [避免怀疑倾向](#避免怀疑倾向)
 
 避免不一致，对应的是人们不愿意改变的倾向，有很多现实中的例子可以佐证这一点，比如几乎每一篇教你如何成功的文章都会直接或间接地提到“跳出舒适区”，正说明人类先天就有留在舒适区中的倾向。
 
@@ -126,10 +119,6 @@ draft: false
 
 > 康德以其“绝对命令”而闻名。所谓绝对命令是某种“黄金法则”，它要求人们遵守某些行为方式，如果所有人都遵守这些方式，那么就能够保证社会制度对每个人来说都是最好的。
 
-关联：
-
-- [[My thoughts on "Influence - The Psychology of Persuasion"#互惠]]
-
 这是一条难以理解的倾向，道德在人类社会的建立中起到了非常重要的作用，而道德的背后很可能就是这种心理倾向在发挥作用。
 
 ### 艳羡 / 妒忌倾向
@@ -145,10 +134,6 @@ draft: false
 ### 回馈倾向
 
 > 人们早就发现，和猿类、猴类、狗类和其他许多认知能力较为低下的动物相同，人类身上也有以德报德、以牙还牙的极端倾向。
-
-关联：
-
-- [[My thoughts on "Influence - The Psychology of Persuasion"#互惠]]
 
 很显然，由战争带来的仇恨螺旋是这种倾向的最佳佐证——战争双方都会产生刻骨的仇恨，让战争不断升级……直到一方被彻底消灭。
 
@@ -243,9 +228,8 @@ draft: false
 
 关联：
 
-- [[My thoughts on "Influence - The Psychology of Persuasion"#社会认同]]
-- [[My thoughts on "The Psychology of Human Misjudgment"#艳羡 / 妒忌倾向|艳羡 / 妒忌倾向]]
-- [[My thoughts on "The Psychology of Human Misjudgment"#被剥夺超级反应倾向|被剥夺超级反应倾向]]
+- [艳羡 / 妒忌倾向](#艳羡--妒忌倾向)
+- [被剥夺超级反应倾向](#被剥夺超级反应倾向)
 
 写下这篇文章时也正是美国的身份政治大行其道的时候，许多人在压力之下追求个性，同时又需要主流社会认同自己的特殊身份，这一定是一种值得研究的现象。
 
@@ -263,8 +247,7 @@ draft: false
 
 关联：
 
-- [[My thoughts on "Influence - The Psychology of Persuasion"#短缺]]
-- [[My thoughts on "The Psychology of Human Misjudgment"#回馈倾向|回馈倾向]]
+- [回馈倾向](#回馈倾向)
 
 具体来说，人类倾向于做前后对比，这会让我们在一些情况下忘记从多个角度客观评价事物。比方说营销常用的手段之一是先让你看不那么好的商品，对比之下其他商品就会显得更好。同理在你购买了很贵的商品之后，一些其实没那么便宜的附加品也会看起来更容易接受。
 
@@ -274,7 +257,7 @@ draft: false
 
 关联：
 
-- [[My thoughts on "The Psychology of Human Misjudgment"#社会认同倾向]]
+- [社会认同倾向](#社会认同倾向)
 
 这里提到了著名的巴普洛夫实验。这里列出一些结论作为参考：
 
@@ -307,10 +290,6 @@ draft: false
 ### 权威 - 错误影响倾向
 
 > 和其所有祖先相同，人类也生活在等级分明的权力结构中，所以大多数人生下来就要跟随领袖，能够成为领袖的则只有少数人。
-
-关联：
-
-- [[My thoughts on "Influence - The Psychology of Persuasion"#权威]]
 
 需要提到的是，当你成为那个“权威”时，要想办法避免自己影响到其他人的判断，使他们产生误会。
 
