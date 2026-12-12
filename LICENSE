@@ -1,6 +1,43 @@
+This repository uses separate licenses for blog content, personal media, and
+site/theme source code.
+
+================================================================================
+1. Blog Content (src/content/**/*.md)
+================================================================================
+
+Copyright (c) 2022-2026 -LAN-
+
+All original written blog posts and pages in `src/content/` (`.md` files) are
+licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International License (CC BY-NC-SA 4.0).
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+================================================================================
+2. Personal Photos, Avatar, and Media Assets
+================================================================================
+
+Copyright (c) 2022-2026 -LAN-. All Rights Reserved.
+
+All personal photos, images, avatars, and media files in `src/assets/images/`,
+`src/content/` (including `src/content/**/photos/`), and `public/favicon/` are
+excluded from both the MIT License and the CC BY-NC-SA 4.0 License. You may not
+copy, redistribute, modify, or use these assets for commercial or non-commercial
+purposes without prior written permission from the author.
+
+================================================================================
+3. Site & Theme Source Code (MIT License)
+================================================================================
+
+All other source code, components, layouts, styles, configuration, and scripts
+in this repository (based on Fuwari: https://github.com/saicaca/fuwari) are
+licensed under the MIT License:
+
 MIT License
 
 Copyright (c) 2024 saicaca
+Copyright (c) 2022-2026 -LAN-
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
