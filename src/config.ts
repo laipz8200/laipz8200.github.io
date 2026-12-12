@@ -61,6 +61,11 @@ export const profileConfig: ProfileConfig = {
 			url: "https://x.com/laipz8200",
 		},
 		{
+			name: "Telegram",
+			icon: "fa6-brands:telegram",
+			url: "https://t.me/ningxueye",
+		},
+		{
 			name: "E-Mail",
 			icon: "fa6-solid:envelope",
 			url: "mailto:laipz8200@outlook.com",
