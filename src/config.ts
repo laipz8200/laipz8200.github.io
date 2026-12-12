@@ -56,9 +56,9 @@ export const profileConfig: ProfileConfig = {
 			url: "https://github.com/laipz8200",
 		},
 		{
-			name: "Twitter",
-			icon: "fa6-brands:twitter",
-			url: "https://twitter.com/laipz8200",
+			name: "X",
+			icon: "fa6-brands:x-twitter",
+			url: "https://x.com/laipz8200",
 		},
 		{
 			name: "E-Mail",
