@@ -95,15 +95,13 @@ export const expressiveCodeConfig: ExpressiveCodeConfig = {
 };
 
 export const giscusConfig: GiscusConfig = {
-	// Enable after turning on GitHub Discussions on laipz8200/laipz8200.github.io,
-	// installing the Giscus GitHub App, and filling in categoryId from https://giscus.app/zh-CN
-	enable: false,
+	enable: true,
 	repo: "laipz8200/laipz8200.github.io",
 	repoId: "R_kgDOG-Hvpw",
 	category: "Announcements",
-	categoryId: "",
+	categoryId: "DIC_kwDOG-Hvp84DNTRM",
 	mapping: "pathname",
-	strict: "0",
+	strict: "1",
 	reactionsEnabled: "1",
 	emitMetadata: "0",
 	inputPosition: "top",
